@@ -51,7 +51,7 @@ widget_view_graph()
 
 ### Repository layout
 
-- Notebooks: `synthetic_data_experiments.ipynb`, `FOR_WAVES_widget_notebook.ipynb`, `Plotting_graphs_and_solutions.ipynb`, `example_loading_single_solution.ipynb`
+- Notebooks: `synthetic_hmm_clustering_experiments.ipynb`, `interactive_waves_sankey_explorer.ipynb`, `interactive_solution_components_dashboard.ipynb`, `load_and_plot_single_solution.ipynb`
 - Core Python modules: `clustering_pipeline.py`, `solution_plotting.py`, `graph_analysis.py`, `graph_widgets.py`, `graph_plotting_results.py`, `access_solutions.py`
 
 ### Version control
